@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T04:33:14.781Z",
+  "generatedAt": "2026-12-10T08:43:26.176Z",
   "weekly": [
     {
       "songId": 218,
-      "count": 12
+      "count": 14
     },
     {
       "songId": 2575,
@@ -14,20 +14,20 @@
       "count": 5
     },
     {
+      "songId": 201,
+      "count": 4
+    },
+    {
       "songId": 2528,
+      "count": 4
+    },
+    {
+      "songId": 431,
       "count": 3
     },
     {
       "songId": 594,
       "count": 3
-    },
-    {
-      "songId": 201,
-      "count": 2
-    },
-    {
-      "songId": 431,
-      "count": 2
     },
     {
       "songId": 506,
@@ -57,7 +57,7 @@
     },
     {
       "songId": 218,
-      "count": 8437
+      "count": 8439
     },
     {
       "songId": 215,
