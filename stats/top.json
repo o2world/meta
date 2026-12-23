@@ -1,9 +1,13 @@
 {
-  "generatedAt": "2026-12-23T00:10:23.783Z",
+  "generatedAt": "2026-12-23T23:57:12.922Z",
   "weekly": [
     {
       "songId": 308,
-      "count": 30
+      "count": 32
+    },
+    {
+      "songId": 218,
+      "count": 5
     },
     {
       "songId": 403,
@@ -14,11 +18,15 @@
       "count": 4
     },
     {
+      "songId": 642,
+      "count": 4
+    },
+    {
       "songId": 1999,
       "count": 3
     },
     {
-      "songId": 218,
+      "songId": 336,
       "count": 3
     },
     {
@@ -30,16 +38,8 @@
       "count": 2
     },
     {
-      "songId": 397,
+      "songId": 377,
       "count": 2
-    },
-    {
-      "songId": 642,
-      "count": 2
-    },
-    {
-      "songId": 103,
-      "count": 1
     }
   ],
   "allTime": [
@@ -57,7 +57,7 @@
     },
     {
       "songId": 218,
-      "count": 8452
+      "count": 8454
     },
     {
       "songId": 215,
@@ -65,7 +65,7 @@
     },
     {
       "songId": 336,
-      "count": 6637
+      "count": 6639
     },
     {
       "songId": 223,
@@ -86,6 +86,10 @@
   ],
   "weeklyFree": [
     {
+      "songId": 336,
+      "count": 3
+    },
+    {
       "songId": 178,
       "count": 2
     },
@@ -95,10 +99,6 @@
     },
     {
       "songId": 243,
-      "count": 1
-    },
-    {
-      "songId": 336,
       "count": 1
     }
   ],
@@ -121,7 +121,7 @@
     },
     {
       "songId": 336,
-      "count": 6637
+      "count": 6639
     },
     {
       "songId": 111,
